@@ -1,6 +1,22 @@
-[build-system]
-requires = ["hatchling"]
-build-backend = "hatchling.build"
+[project]
+name = "pfmg"
+version = "0.1.12"
+description = "Python library for morphological and grammatical processing, lexicon realization, and invented-language translation."
+authors = [
+    { name = "Korantin Lévêque", email = "korantin.leveque@protonmail.com" },
+]
+license = { text = "bsd" }
+readme = "README.md"
+requires-python = ">=3.14,<3.15"
+dependencies = [
+    "frozendict",
+    "more-itertools",
+    "nltk",
+    "numpy",
+    "polars",
+    "pycue",
+    "pyyaml",
+]
 
 [dependency-groups]
 lint = [
@@ -25,26 +41,9 @@ dev = [
     "pre-commit",
 ]
 
-[project]
-name = "pfmg"
-version = "0.1.12"
-description = "Python library for morphological and grammatical processing, lexicon realization, and invented-language translation."
-authors = [
-    { name = "Korantin Lévêque", email = "korantin.leveque@protonmail.com" },
-]
-license = { text = "bsd" }
-readme = "README.md"
-requires-python = ">=3.14,<3.15"
-
-dependencies = [
-    "frozendict",
-    "more-itertools",
-    "nltk",
-    "numpy",
-    "polars",
-    "pycue",
-    "pyyaml",
-]
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
 
 [tool.coverage.run]
 source = ["pfmg"]
