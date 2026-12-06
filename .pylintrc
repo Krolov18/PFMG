@@ -43,7 +43,8 @@ disable=format,
     non-ascii-name,
     unspecified-encoding,
     useless-else-on-loop,
-    no-else-raise
+    no-else-raise,
+    abstract-method
 enable=c-extension-no-member
 
 [TYPECHECK]

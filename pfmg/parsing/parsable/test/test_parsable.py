@@ -83,4 +83,4 @@ def test_abc_parsable_abstract_parse_raises() -> None:
         pass
 
     with pytest.raises(TypeError):
-        Incomplete()
+        Incomplete()  # ty: ignore[abstract-class-instantiation]
